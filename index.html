@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat UI</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Chat Container */
+.chat-container {
+  width: 360px;
+  height: 600px;
+  background: #020617;
+  border-radius: 18px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: rgba(2,6,23,0.9);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #38bdf8;
+}
+
+.header-info h3 {
+  color: #e5e7eb;
+  font-size: 15px;
+}
+
+.header-info span {
+  font-size: 12px;
+  color: #22c55e;
+}
+
+/* Messages */
+.chat-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  background: #020617;
+}
+
+.message {
+  max-width: 75%;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.received {
+  background: #1e293b;
+  color: #e5e7eb;
+  align-self: flex-start;
+}
+
+.sent {
+  background: #38bdf8;
+  color: #020617;
+  align-self: flex-end;
+}
+
+/* Input */
+.chat-input {
+  display: flex;
+  padding: 12px;
+  background: rgba(2,6,23,0.95);
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background: #1e293b;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+.chat-input button {
+  margin-left: 10px;
+  padding: 10px 16px;
+  border-radius: 50%;
+  border: none;
+  background: #38bdf8;
+  cursor: pointer;
+  color: #020617;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="chat-container">
+
+  <!-- Header -->
+  <div class="chat-header">
+    <div class="avatar"></div>
+    <div class="header-info">
+      <h3>Alex Johnson</h3>
+      <span>Online</span>
+    </div>
+  </div>
+
+  <!-- Messages -->
+  <div class="chat-messages">
+    <div class="message received">Hey! How are you?</div>
+    <div class="message sent">I'm good 😊 How about you?</div>
+    <div class="message received">Doing great! Working on a project.</div>
+    <div class="message sent">Nice! Let me know if you need help.</div>
+  </div>
+
+  <!-- Input -->
+  <div class="chat-input">
+    <input type="text" placeholder="Type a message...">
+    <button>➤</button>
+  </div>
+
+</div>
+
+</body>
+</html>
